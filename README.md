@@ -1,14 +1,18 @@
 # OmarArena 3D
 
-Windows builds of OmarArena 3D, a small 3D game made with Godot.
+OmarArena 3D is a small 3D game made with Godot. This repository hosts its version releases.
 
-## Download
+## Versions
 
-Open the [Releases page](https://github.com/omararena3d/omar-arena/releases), pick a version, download its `.7z`, unzip it and run `OmarArena3D.exe`. Each package also has a `START-HERE.txt` with the details.
+Each release holds one game data file (`OmarArena3D.pck`) for one version:
 
-## For the launcher
+| Tag | File |
+| --- | --- |
+| v1.1 | OmarArena3D-1.1.pck |
+| v1.0 | OmarArena3D-1.0.pck |
 
-Each release carries one Windows package. The public API lists them without a token:
+The launcher reads the version list from the public API and downloads the `.pck` for the version you pick:
 
-- https://api.github.com/repos/omararena3d/omar-arena/releases
-- https://api.github.com/repos/omararena3d/omar-arena/releases/latest
+- https://api.github.com/repos/omararena3d/omar-arena/releases?per_page=30
+
+Nothing here needs a token: the repository and its releases are public.
