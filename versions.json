@@ -2,8 +2,45 @@
  "game": "Omar Arena 3D",
  "engine": "4.8",
  "versions": [
- {"version": "1.4", "date": "2026-12-31", "notes": "Skins menu: pick a character instead of a colour, unlock the locked ones with a code. New skins: دحيح الفصل (top student) with the beam of knowledge شعاع العلم, and هاكر (حماده) with HACK. Powers fire with Q on desktop and with the POWER button on the phone. Every skin is the same height.", "pack": {"url": "https://github.com/omararena3d/omar-arena/releases/download/v1.4/OmarArena3D-1.4.pck", "size": 2140300, "sha256": "4923c7b8541d9b012dfa4af7ebceb3a3de4737bf04214c74e36441bafafc8403"}},
- {"version": "1.3", "date": "2026-12-28", "notes": "Settings gear in the top-right corner: Arabic and English, mouse speed, invert look, sprint hold/toggle, start view. Sword is melee only. Camera look works with a mouse, a touchpad drag and the arrow keys.", "pack": {"url": "https://github.com/omararena3d/omar-arena/releases/download/v1.3/OmarArena3D-1.3.pck", "size": 869464, "sha256": "37439fe3bfe358ede8c44b829d745b0352940b98ad89e840b0e93c01d61a1ba6"}},
- {"version": "1.2", "date": "2026-12-27", "notes": "Desktop build stops using the phone touch controls.", "pack": {"url": "https://github.com/omararena3d/omar-arena/releases/download/v1.2/OmarArena3D-1.2.pck", "size": 343440, "sha256": "f1c6712661fd3f684e2dbedb2d2e5651848ff2503b2d80ccac161d61ce9c567f"}}
+  {
+   "version": "1.5",
+   "date": "2027-01-01",
+   "notes": "Birthday build. The settings gear opens in the middle of a game and pauses it, bought weapons die with the run, and the free birthday skin (عيد ميلاد) turns the whole game into a birthday stage: cake enemies, present chests, and a CAKE power that drops a three-tier cake for 150 damage in a 9 m ring. Also LAN co-op on the same wifi, the footballer skin and the target board.",
+   "pack": {
+    "url": "https://github.com/omararena3d/omar-arena/releases/download/v1.5/OmarArena3D-1.5.pck",
+    "size": 4026396,
+    "sha256": "ab4cce4ea2bb04b1dadb72508040e7d01f9a022ad5539b9a8fcb7686e0255ec5"
+   }
+  },
+  {
+   "version": "1.4",
+   "date": "2026-12-31",
+   "notes": "Skins menu: pick a character instead of a colour, unlock the locked ones with a code. New skins: دحيح الفصل (top student) with the beam of knowledge شعاع العلم, and هاكر (حماده) with HACK. Powers fire with Q on desktop and with the POWER button on the phone. Every skin is the same height.",
+   "pack": {
+    "url": "https://github.com/omararena3d/omar-arena/releases/download/v1.4/OmarArena3D-1.4.pck",
+    "size": 2140300,
+    "sha256": "4923c7b8541d9b012dfa4af7ebceb3a3de4737bf04214c74e36441bafafc8403"
+   }
+  },
+  {
+   "version": "1.3",
+   "date": "2026-12-28",
+   "notes": "Settings gear in the top-right corner: Arabic and English, mouse speed, invert look, sprint hold/toggle, start view. Sword is melee only. Camera look works with a mouse, a touchpad drag and the arrow keys.",
+   "pack": {
+    "url": "https://github.com/omararena3d/omar-arena/releases/download/v1.3/OmarArena3D-1.3.pck",
+    "size": 869464,
+    "sha256": "37439fe3bfe358ede8c44b829d745b0352940b98ad89e840b0e93c01d61a1ba6"
+   }
+  },
+  {
+   "version": "1.2",
+   "date": "2026-12-27",
+   "notes": "Desktop build stops using the phone touch controls.",
+   "pack": {
+    "url": "https://github.com/omararena3d/omar-arena/releases/download/v1.2/OmarArena3D-1.2.pck",
+    "size": 343440,
+    "sha256": "f1c6712661fd3f684e2dbedb2d2e5651848ff2503b2d80ccac161d61ce9c567f"
+   }
+  }
  ]
 }
