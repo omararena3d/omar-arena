@@ -3,6 +3,16 @@
  "engine": "4.8",
  "versions": [
   {
+   "version": "1.6",
+   "date": "2027-01-02",
+   "notes": "Ten stages instead of six: Toxic Swamp, Sky Islands, Scrap Yard and Crystal Mine join the six, and every stage has its own map built to match its name and its own creatures (dock drone, cavern golem, forge hound, forest treant, temple cultist, sand mummy, swamp slime, storm wisp, scrap bot, crystal crawler). The skin is locked once a run starts. Hosting from the phone works now: the Android build carries the INTERNET permission.",
+   "pack": {
+    "url": "https://github.com/omararena3d/omar-arena/releases/download/v1.6/OmarArena3D-1.6.pck",
+    "size": 4063792,
+    "sha256": "d1cacc69fefde08f25df083d11f7ad470851bf05f97f4f1af12b2abf35b73812"
+   }
+  },
+  {
    "version": "1.5",
    "date": "2027-01-01",
    "notes": "Birthday build. The settings gear opens in the middle of a game and pauses it, bought weapons die with the run, and the free birthday skin (عيد ميلاد) turns the whole game into a birthday stage: cake enemies, present chests, and a CAKE power that drops a three-tier cake for 150 damage in a 9 m ring. Also LAN co-op on the same wifi, the footballer skin and the target board.",
